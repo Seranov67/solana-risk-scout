@@ -65,7 +65,7 @@ Tests use local synthetic fixtures and local temporary databases. Fixtures are n
 
 CoinGecko's `/onchain/networks/solana/pools/<pool>` endpoint provides the pinned pool's reserve and 24-hour volume; the response must prove the pool and mint identities. Solana's `getAccountInfo` is called for that mint with `jsonParsed` and finalized commitment. Provider URLs and request times are retained in local reports; API credentials are not written to reports or database records.
 
-Contest entry has not been submitted. No automatic posting or transaction functionality is included.
+Submitted to the Long Tail AI Agents track on 12 December 2026. No automatic posting or transaction functionality is included.
 
 ## Demo
 
