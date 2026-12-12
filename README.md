@@ -67,6 +67,10 @@ CoinGecko's `/onchain/networks/solana/pools/<pool>` endpoint provides the pinned
 
 Contest entry has not been submitted. No automatic posting or transaction functionality is included.
 
+## Demo
+
+[Watch the 45-second demo](https://youtu.be/HMNwlcQ89bg). It shows historical observations and a static report.
+
 ## Screenshots
 
 These images show a historical live observation from 12 December 2026, not a current market quote. CoinGecko upstream freshness was not verified. The second image is a selected-field view of the stored observation.
