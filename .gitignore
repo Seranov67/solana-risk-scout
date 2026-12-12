@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.json
+report.html
+__pycache__/
+*.py[cod]
+
+# Local demo production assets; reviewed images are intentionally tracked separately.
+demo/*.wav
+demo/*.log
+demo/*.srt
+demo/*-asr.json
+demo/*.mp4
+
+demo/segments.txt
+demo/*.zip
